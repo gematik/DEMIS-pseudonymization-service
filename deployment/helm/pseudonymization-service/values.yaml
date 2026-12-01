@@ -45,7 +45,7 @@ deploymentLabels: {}
 # customEnvVars
 #   key: value
 customEnvVars:
-  JAVA_TOOL_OPTIONS: "-XX:ActiveProcessorCount=2 -XX:MaxRAMPercentage=40.0 -XX:MaxMetaspaceSize=128m -XX:+UseG1GC"
+  JAVA_TOOL_OPTIONS: "-XX:ActiveProcessorCount=2 -XX:MaxRAMPercentage=30.0 -XX:MaxMetaspaceSize=128m -XX:+UseG1GC"
   TZ: "Europe/Berlin"
   DB_URL: "jdbc:postgresql://pgbouncer.demis.svc.cluster.local:5432/pseudonymization"
   DB_USERNAME: "pseudo-admin"
@@ -125,10 +125,10 @@ service:
 # Default Resources
 resources:
   limits:
-    memory: "400Mi"
+    memory: "450Mi"
   requests:
     cpu: "100m"
-    memory: "400Mi"
+    memory: "450Mi"
 
 autoscaling:
   enabled: false

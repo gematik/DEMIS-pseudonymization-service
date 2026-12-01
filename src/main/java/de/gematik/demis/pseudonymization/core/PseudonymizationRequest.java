@@ -28,10 +28,10 @@ package de.gematik.demis.pseudonymization.core;
  */
 
 import com.fasterxml.jackson.annotation.JsonAutoDetect;
-import com.fasterxml.jackson.databind.annotation.JsonSerialize;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import java.util.Objects;
+import tools.jackson.databind.annotation.JsonSerialize;
 
 /** Pseudonymization Request structure. */
 @JsonAutoDetect(fieldVisibility = JsonAutoDetect.Visibility.ANY)

@@ -105,7 +105,7 @@ Environment Variables
 {{- $envs = set $envs "SPRING_CONFIG_IMPORT" (printf "optional:configtree:%s/*/" ( include "pseudonymization-service.secretMountPath" .)) -}}
 {{- if .Values.customEnvVars -}}
 {{- range $key, $value := .Values.customEnvVars -}}
-{{ if $value -}}
+{{- if not (kindIs "invalid" $value) -}}
 {{- $envs = set $envs $key $value }}
 {{- end -}}
 {{- end -}}
